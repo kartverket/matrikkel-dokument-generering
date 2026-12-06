@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM dhi.io/bun:1.4.5-alpine-dev@sha256:14d2f294eca595a70ece6b1e595553b38a763936bc2ab9bc7dfc46e999f104e5 AS builder
+FROM dhi.io/bun:1.4.5-alpine-dev@sha256:322a3fc98ebbfe220a7398b935b9eaea235beb835480678841002c96a0ea58fb AS builder
 
 WORKDIR /srv
 
@@ -10,7 +10,7 @@ RUN bun run build     # builds dist/
 RUN bun build src/api/server.ts --outfile server.js --target bun --bundle
 
 # Stage 2: Runtime
-FROM dhi.io/bun:1.4.5-alpine@sha256:de13301a2d83ee38fe6bd81e2f6dec95e157545a99b5907bb1e1d4b761abbf89 AS runtime
+FROM dhi.io/bun:1.4.5-alpine@sha256:fc95e2aed2deaf79cf3071fca2f4d6fdfc58325eea77d62bc793d9db05b8728e AS runtime
 
 ENV USER_ID=65532 \
     TZ=Europe/Oslo \
