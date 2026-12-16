@@ -27,7 +27,7 @@
     "@kv-designsystem/react": "^1.0.0-alpha.7",
     "@tailwindcss/cli": "^4.3.5",
     "clsx": "^2.1.1",
-    "hono": "^4.13.23",
+    "hono": "^5.0.2",
     "i18next": "^27.2.11",
     "pino": "^10.4.0",
     "prom-client": "^15.1.3",
