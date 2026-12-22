@@ -24,7 +24,7 @@
     "@hono/structured-logger": "^1.0.0",
     "@hono/swagger-ui": "^0.6.3",
     "@hono/zod-openapi": "^1.6.4",
-    "@kv-designsystem/react": "^1.0.0-alpha.7",
+    "@kv-designsystem/react": "^1.0.0-alpha.9",
     "@tailwindcss/cli": "^4.3.5",
     "clsx": "^2.1.1",
     "hono": "^5.0.3",
