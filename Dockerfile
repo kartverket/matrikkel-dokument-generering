@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM dhi.io/bun:1.4.5-alpine-dev@sha256:4cc4739ae0a659f2500c611f7f2eccfbe9c2f0dc2e9ec8896fad9582c16a58eb AS builder
+FROM dhi.io/bun:1.4.5-alpine-dev@sha256:1589ec20c5826093074448949bca192387f97f573dbda2a9bf990a148b9d529a AS builder
 
 WORKDIR /srv
 
